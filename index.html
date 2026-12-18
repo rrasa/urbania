@@ -1,0 +1,11 @@
+<!doctype html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#94dfe6"><title>Urbania · Kota Miniku</title></head><body>
+<canvas id="sea"></canvas><canvas id="world" aria-label="Pulau Urbania, pilih petak untuk melihat atau membangun"></canvas>
+<header><div class="logo"><canvas id="badge" width="150" height="150"></canvas>Urbania</div>
+<button id="stats" class="panel" aria-label="Statistik kota"><span><i class="coin">★</i><b id="gold"></b></span><span><i data-lucide="users-round"></i><b id="pop"></b></span><span><i data-lucide="smile"></i><b id="joy"></b></span></button>
+<div class="row"><div class="panel speed"><button id="pause" aria-label="Jeda"></button><button id="speed" aria-label="Kecepatan">1×</button></div><button class="panel" id="settings" aria-label="Pengaturan"><i data-lucide="settings"></i></button></div></header>
+<div id="clock" class="panel"></div>
+<div class="stack left"><button class="panel" id="goals" aria-label="Misi kota"><i data-lucide="clipboard-check"></i></button><button class="panel" id="report" aria-label="Keuangan dan pajak"><i data-lucide="chart-no-axes-column"></i></button></div>
+<div class="stack right"><div class="panel"><button id="plus" aria-label="Perbesar"><i data-lucide="plus"></i></button><button id="minus" aria-label="Perkecil"><i data-lucide="minus"></i></button></div><button class="panel" id="rotate" aria-label="Putar pulau"><i data-lucide="rotate-cw"></i></button><button class="panel" id="center" aria-label="Pusatkan"><i data-lucide="scan"></i></button></div>
+<div id="bottom"><div id="tip" hidden></div><nav class="panel"></nav></div>
+<dialog><div id="content"></div><button class="close" aria-label="Tutup">×</button></dialog>
+<script type="module" src="/main.js"></script></body></html>
